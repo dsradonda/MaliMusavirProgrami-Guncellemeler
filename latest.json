@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "app_id": "mali-musavir-programi",
-  "version": "G212",
-  "title": "G212 Güncellemesi",
+  "version": "G215",
+  "title": "G215 Güncellemesi",
   "notes": [
-    "212"
+    "215"
   ],
-  "published_at": "2026-11-30 11:07:29",
-  "package_url": "https://github.com/dsradonda/MaliMusavirProgrami-Guncellemeler/releases/download/G212/MaliMusavirProgrami_Update_G212.zip",
-  "package_sha256": "c250ac0b8c3e96d565840d55205931e70640280d91f736cab46bc3e5761210a3",
-  "package_size": 127369474,
+  "published_at": "2026-12-05 10:14:25",
+  "package_url": "https://github.com/dsradonda/MaliMusavirProgrami-Guncellemeler/releases/download/G215/MaliMusavirProgrami_Update_G215.zip",
+  "package_sha256": "595c309d73acc2634a100c5d88c82e62d70a9776f378800645813a075262862c",
+  "package_size": 127594408,
   "mandatory": false,
   "signature_algorithm": "Ed25519",
-  "signature": "s1po0DHD0yRhw8c0OpCT7iuV73PpORErvIXhe8JLt48DO/yOZPAwNcBjlo89muOZFCcyRy1sW3+qWZjDEAbFBQ=="
+  "signature": "SpAZmT6rggPOQu2685o9DvWCNf40Ghn2s4bjK633J6Tf6T2RSaOL8NCk1NZTJus86+cY6RCZzvf1rBxZu/9qBg=="
 }
