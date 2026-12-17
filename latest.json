@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "app_id": "mali-musavir-programi",
-  "version": "G226",
-  "title": "G226 Güncellemesi",
+  "version": "G229",
+  "title": "G229 Güncellemesi",
   "notes": [
-    "serbest meslek makbuzu"
+    "229"
   ],
-  "published_at": "2026-12-09 19:53:33",
-  "package_url": "https://github.com/dsradonda/MaliMusavirProgrami-Guncellemeler/releases/download/G226/MaliMusavirProgrami_Update_G226.zip",
-  "package_sha256": "52d7be50177b1a65565b26f2332f8f44cb400bbc112a66702d66b7c69fe24dde",
-  "package_size": 127937405,
+  "published_at": "2026-12-17 17:18:18",
+  "package_url": "https://github.com/dsradonda/MaliMusavirProgrami-Guncellemeler/releases/download/G229/MaliMusavirProgrami_Update_G229.zip",
+  "package_sha256": "85e8b7ef75e0007e8d8605284f3aedd4849d3f9b45e10504509c2f40c5c19870",
+  "package_size": 128015965,
   "mandatory": false,
   "signature_algorithm": "Ed25519",
-  "signature": "VwqnNbVHj/dbgQbNg7AB6/QogG3dkLbdnbb79OmbUKSzdnE/5VaD3UlmuQ3ANdQtn5CMZ/gWfcKfKj3sOLJsDw=="
+  "signature": "eWDw7s2oFnGlvWd+FZDcNhD2SVB0YRWWisB4a0n/88MV4Q3wxJYDtlkjzNm77dUJ942LI4F/AZapTTTwZNaABg=="
 }
