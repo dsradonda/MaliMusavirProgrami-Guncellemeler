@@ -1,16 +1,34 @@
 {
   "schema": 1,
   "app_id": "mali-musavir-programi",
-  "version": "G229",
-  "title": "G229 Güncellemesi",
+  "version": "G231",
+  "title": "G231 Güncellemesi",
   "notes": [
-    "229"
+    "Tarayıcı açılışı (tüm plan düğmeleri): Chrome artık ortak bir başlatıcıyla açılıyor:",
+    "Geçici dosyalar Türkçe harf içermeyen bir klasöre yazılıyor (C:\\ProgramData\\...).",
+    "Chrome'un bağlantı noktasını program kendisi seçiyor, hatadaki dosyaya artık hiç gerek kalmıyor.",
+    "Chrome açılmazsa sırayla 5 yol deneniyor, en sonda Microsoft Edge. Hangi yol çalıştıysa bilgisayar onu hatırlıyor ve bir dahakine ilk onu deniyor.",
+    "İşletme (Hesap Planını ve K. Alt Türlerini Çek): Yine olmazsa pencere hem API'nin hem tarayıcının neden olmadığını yazıyor. Teknik döküm yerine Türkçe sebep ve yapılacaklar çıkıyor.",
+    "Bilanço Hesap Planı Çek: Firma kodu artık istenmiyor. API olmazsa plan ALTOS portalından okunuyor. Firma eşleştirmesi vergi numarasıyla da yapılıyor.",
+    "İşletme Planı Aktarım Merkezi (toplu çekim): Aynı başlatıcıyı kullanıyor.",
+    "Test durumu",
+    "21 yeni otomatik test geçti.",
+    "Gerçek bir Chrome ile SÜLEYMAN adlı klasörde de denedim: ilk yol bilerek başarısız oldu, program kendiliğinden ikinci yola geçti ve 2,3 saniyede açıldı. İkinci denemede bu yol doğrudan seçildi ve 0,6 saniye sürdü. Kapanınca tarayıcı ve geçici klasör temizlendi.",
+    "Canlı ALTOS'la ve Windows'ta deneyemedim. Yine olmazsa pencere hangi yolların denendiğini yazacak, ayrıntı altos_tarayici_tani.log dosyasına kaydedilecek.",
+    "Bilmen gerekenler",
+    "Kaynakta 18 Aralık'taki bilanço hız değişiklikleri de var, G230'a onlar da girecek.",
+    "test_altos_isletme_plani dosyasında bir test zaten önceden başarısızdı, bu değişiklikle ilgisi yok. Derlemeyi durdurmayacak.",
+    "Değiştirdiğim dosyaların eski hâlleri .bak_G230_ONCESI_20261219 olarak yedeklendi.",
+    "Sırada ne var",
+    "Bu bilgisayarda C:\\MaliMusavirProgrami\\G230_DERLE_KUR.bat çalışacak. Önce testleri yapıyor, sonra derleyip kuruyor; kurmadan önce programı kapatmanı istiyor.",
+    "Ardından G230'u Güncellemeler Merkezi'nden yayınlayınca Süleyman Bey'in bilgisayarına geçecek.",
+    "G230'u şimdi bu bilgisayarda derleyip kurmamı ister misin? Kurulum sırasında Mali Müşavir Programı'nın kapatılması gerekecek."
   ],
-  "published_at": "2026-12-17 17:18:18",
-  "package_url": "https://github.com/dsradonda/MaliMusavirProgrami-Guncellemeler/releases/download/G229/MaliMusavirProgrami_Update_G229.zip",
-  "package_sha256": "85e8b7ef75e0007e8d8605284f3aedd4849d3f9b45e10504509c2f40c5c19870",
-  "package_size": 128015965,
+  "published_at": "2026-12-19 15:00:57",
+  "package_url": "https://github.com/dsradonda/MaliMusavirProgrami-Guncellemeler/releases/download/G231/MaliMusavirProgrami_Update_G231.zip",
+  "package_sha256": "149b60d2f054af03ca82231067ccf8c79ccd446f3b3ebb7583fdc1f4929b0c8b",
+  "package_size": 128054673,
   "mandatory": false,
   "signature_algorithm": "Ed25519",
-  "signature": "eWDw7s2oFnGlvWd+FZDcNhD2SVB0YRWWisB4a0n/88MV4Q3wxJYDtlkjzNm77dUJ942LI4F/AZapTTTwZNaABg=="
+  "signature": "DeRYQpFWt9Wo4HarMJM9XMlpk3PwtW5HBQ3xnt2UaYNNd8DNyZB8gYQCotFHoOpx6CibeLJUtyldz6Exiua9CQ=="
 }
