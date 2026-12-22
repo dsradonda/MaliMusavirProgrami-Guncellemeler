@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "app_id": "mali-musavir-programi",
-  "version": "G233",
-  "title": "G233 Güncellemesi",
+  "version": "G240",
+  "title": "G240 Güncellemesi",
   "notes": [
-    "233"
+    "240"
   ],
-  "published_at": "2026-12-19 16:44:37",
-  "package_url": "https://github.com/dsradonda/MaliMusavirProgrami-Guncellemeler/releases/download/G233/MaliMusavirProgrami_Update_G233.zip",
-  "package_sha256": "0ee8ae0d0e2706901cdad29b2106bebb48f49cf601655fa263b7614a708b5370",
-  "package_size": 128065956,
+  "published_at": "2026-12-22 17:08:59",
+  "package_url": "https://github.com/dsradonda/MaliMusavirProgrami-Guncellemeler/releases/download/G240/MaliMusavirProgrami_Update_G240.zip",
+  "package_sha256": "eece55419a4119dde0e689fdd45c3c29a714ded7d2cc080a6af1a66347590e8c",
+  "package_size": 128309315,
   "mandatory": false,
   "signature_algorithm": "Ed25519",
-  "signature": "mM6rkuo/ZhZZdPoflXeEvWNQwKptuduhaqgn/3f2ee/TnunGtfWHdbRtaJmeoDNPi1cdEoGLnX+/5ikkA/mfBg=="
+  "signature": "qSTGrr2rsoS8PM0GYIGIa8YwNk3bs8yVvFsdHdxS/65ELLrLtfzYwWRqs3rU9VcwWVzu/oO8kRIR/Clm1jwCDg=="
 }
