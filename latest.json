@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "app_id": "mali-musavir-programi",
-  "version": "G242",
-  "title": "G242 Güncellemesi",
+  "version": "G249",
+  "title": "G249 Güncellemesi",
   "notes": [
-    "242"
+    "g249"
   ],
-  "published_at": "2026-12-22 18:13:58",
-  "package_url": "https://github.com/dsradonda/MaliMusavirProgrami-Guncellemeler/releases/download/G242/MaliMusavirProgrami_Update_G242.zip",
-  "package_sha256": "7f58ee1e0a389efc62d85fc049df905571d27c9f1699df44391464ca6bfeb320",
-  "package_size": 128315111,
+  "published_at": "2026-12-24 14:45:29",
+  "package_url": "https://github.com/dsradonda/MaliMusavirProgrami-Guncellemeler/releases/download/G249/MaliMusavirProgrami_Update_G249.zip",
+  "package_sha256": "24398107e00a9ab36a8a41a409c58eace278187db06c60182af746b3d85ef6cd",
+  "package_size": 128530522,
   "mandatory": false,
   "signature_algorithm": "Ed25519",
-  "signature": "cG1xyT3eUXk2BZxv1tEDBGUblA7seNmgKirZpPV4oXDUWYxbWzwSI984WbHxqD8iO6FAv7CXJ7AAb0WJY0pLAg=="
+  "signature": "dEMh20W6gNwf9m5TlMDnjQbJFDGGsJYaTEV2yshM74CUBkv0G4jWkPBmOnce4O5ZbNn82I0dm7up+CPLMDVSAw=="
 }
